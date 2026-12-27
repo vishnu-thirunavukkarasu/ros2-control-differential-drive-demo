@@ -8,11 +8,13 @@ A ROS 2 Jazzy learning project that integrates a differential-drive mobile base 
 
 ### Project demonstration
 
-The screen recording of this project will be added here once it has been uploaded. For now, see the `rqt_graph` screenshot below for the running ROS graph.
 
-<!-- Replace this note with a link to your own project recording, for example:
-[![Watch the project demo](YOUR_THUMBNAIL_URL)](YOUR_VIDEO_URL)
--->
+
+
+
+https://github.com/user-attachments/assets/d555df03-64cf-43a5-bc87-e3cd1d3ef7e6
+
+
 
 ### Learning reference
 
